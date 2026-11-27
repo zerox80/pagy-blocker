@@ -94,3 +94,6 @@ dist
 
 # Mac
 .DS_Store
+
+# Chrome-generated extension metadata (created when loading unpacked)
+_metadata/
