@@ -1,6 +1,6 @@
 /**
  * @file Central utility functions for Pagy Blocker.
- * @version 11.5
+ * @version 11.6
  */
 
 import { EXTENSION_CONFIG } from './config.js';

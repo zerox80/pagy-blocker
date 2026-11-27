@@ -1,5 +1,11 @@
 # Changelog
 
+## 11.6 (2026-11-27)
+
+- Version bump to `11.6` in `manifest.json`, `package.json`, `package-lock.json`, and `core/config.js`.
+- Updated `@version` headers across source files to match 11.6.
+- Updated filter lists (`filter_optimized.txt`, `filter_precompiled.json`).
+
 ## 11.5 (2026-06-23)
 
 - Version bump to `11.5` in `manifest.json`, `package.json`, `package-lock.json`, and `core/config.js` (Chrome Web Store release).

@@ -1,6 +1,6 @@
 /**
  * @file Popup UI for Pagy Blocker.
- * @version 11.5
+ * @version 11.6
  */
 
 import { EXTENSION_CONFIG } from '../core/config.js';

@@ -1,6 +1,6 @@
 /**
  * @file Content script wrapper for ES module support.
- * @version 11.5
+ * @version 11.6
  */
 
 (async () => {
